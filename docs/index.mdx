@@ -1,0 +1,81 @@
+---
+title: "HappyWan AI Video Generator: How to Make 45-Second Clips with Sound"
+description: "A practical guide to HappyWan, Alibaba's all-in-one video model: 2–45 second clips at up to 1080p with native audio, first and last frames, up to 70 references, and when to use Kling 4.5 instead."
+---
+
+Long AI video used to mean stitching five-second clips together and fixing the seams afterwards. In December 2026 two models changed that. Alibaba's HappyWan and Kuaishou's Kling 4.5 Preview can each produce up to 45 seconds of video, with sound, in a single generation. This guide explains what HappyWan does, how to write prompts that use the full 45 seconds well, what it costs, and when a different model is the better choice.
+
+## What HappyWan is
+
+HappyWan is Alibaba's all-in-one Wan AI video model. It was released on December 8, 2026, three days after it first appeared in an anonymous video arena under the code name "Black Falcon", where it climbed to first place with clips of up to 45 seconds. It comes in two tiers: HappyWan (standard) and HappyWan Prime, a faster and more expensive version.
+
+You can use it online through the [HappyWan AI video generator](https://www.nereo.io/happy-wan) page, which runs in the browser and does not require an Alibaba Cloud account. One generation gives you a continuous clip of 2 to 45 seconds at 480p, 720p or 1080p, and the audio is created in the same pass as the picture.
+
+![HappyWan AI video generator](/assets/happywan-ai-video-generator.jpg)
+
+## Key features
+
+**45 seconds in one generation.** HappyWan turns a written idea or a still image into one continuous video. You can work from text alone, or give it a first frame (and optionally a last frame) through image to video. That is long enough for a product reveal with a payoff, a full character moment, or a social clip that does not need to be cut together from parts.
+
+**Up to 70 references.** In Reference to Video mode you can attach up to 50 images, 10 videos and 10 audio clips in one prompt. Use them to show the model your characters, locations, products and visual style. The point is consistency: faces, outfits and product details stay the same as the camera angle changes from shot to shot.
+
+**Text-based editing and extending.** Upload an existing clip of up to 45 seconds and describe what should change — the colour of a jacket, one object in the scene. HappyWan keeps the motion, framing and timing and only changes what you asked for. If the take is too short, you can extend it by up to another 45 seconds.
+
+**Dialogue, music and sound together.** Picture, spoken lines, music and sound effects are generated together, so a door slam lands on the frame where the door closes and the score follows the mood of the scene. You get one finished clip without a separate audio pass.
+
+**Multiple languages.** Write each spoken line in the language of your audience and name that language in the prompt. Launch reports say it handles dialogue in dozens of languages, which makes it practical to produce local versions of the same explainer or ad while keeping the same look.
+
+**Natural motion and camera moves.** Characters move with believable weight, and you can ask for push-ins, tracking shots and crane reveals to control the energy of each scene.
+
+## How to write a 45-second prompt
+
+The biggest mistake with long-form models is writing a five-second prompt and asking for 45 seconds. The model then fills the time with drift. A better approach:
+
+1. **Choose the mode first.** Text to Video for ideas that start from nothing, Image to Video when you have a key frame (a product shot, a character design), Reference to Video when consistency across many shots matters most.
+2. **Write the scene beat by beat.** Say who is in the shot, where they are, and what happens in each part of the clip. For 45 seconds, think in three or four beats: an opening image, a development, a turn, and an ending.
+3. **Write the sound into the prompt.** Put dialogue in quotation marks and say who speaks it. Name the music style and any key sound effects ("rain on the window, a kettle starting to whistle").
+4. **Name the camera.** "Slow push-in on her face", "tracking shot alongside the horse", "crane up to reveal the market". Camera language gives each beat a clear visual change.
+5. **Start short, then go long.** Test the look with a 5-second clip at 480p. When the characters, lighting and style are right, run the full length at 720p or 1080p.
+
+A simple example structure: *"21:9, a 1930s ballroom. Beat 1: wide shot, a band plays a slow tango, couples circle the floor. Beat 2: push-in on an inspector at the bar watching a woman in a black coat. Beat 3: she crosses the room and asks him to dance; he says 'I don't dance on duty.' Beat 4: they dance anyway, camera orbits them as the music swells."*
+
+## What it costs
+
+HappyWan is billed per second of output video, and the price is the same with or without sound. On the standard tier it is 2 credits per second at 480p, 3.75 at 720p and 7.5 at 1080p — a 5-second 720p clip is 19 credits, and a full 45 seconds at 1080p is 338. HappyWan Prime costs 3.25, 6.25 and 12.5 credits per second at the same resolutions. In Reference to Video, the seconds of your reference videos are billed too; reference images and audio add nothing. The cost is shown before you generate, so you always know what a take will use.
+
+## Good use cases
+
+- **Short dramas and dialogue scenes.** Two or three characters, a few lines each, one location.
+- **Product reveals and ads.** Attach product photos as references so packaging and logos stay accurate across angles.
+- **Trailers and short films.** Forty-five seconds is enough for setup, twist and payoff.
+- **Retro and stylised looks.** For example, a 4:3 VHS home video with a date stamp.
+- **Food and travel vlogs.** Native sound — sizzling, crowd noise, a first reaction — makes these feel real.
+
+## When to pick a different model
+
+HappyWan is strongest when you want consistency from many references, or when you want to edit and extend existing footage. If your priority is a multi-shot story generated from one prompt with very fast action, it is worth comparing it with Kling 4.5.
+
+![Kling 4.5 AI video generator](/assets/kling-4-5-ai-video-generator.jpg)
+
+Kling 4.5 Preview, released by Kuaishou on December 15, 2026, also produces up to 45 seconds of 1080p video in a single pass, but it is built around multi-shot, multi-angle storytelling. It follows detailed instructions on shot order and pacing, or turns a short prompt into a fully directed scene, and it generates multilingual dialogue with lip sync, music and sound effects. Its most useful feature for budgeting is a 480p Draft Mode. You can read the details and try it on the [Kling 4.5 AI](https://www.nereo.io/kling-4-5) page: drafts cost 3 credits per second and the final 1080p render costs 11 credits per second, so you can test framing and pacing cheaply before committing.
+
+A practical rule of thumb:
+
+| If you need… | Start with |
+| --- | --- |
+| Many reference images, consistent faces and products | HappyWan |
+| Editing or extending a clip you already have | HappyWan |
+| A multi-shot story from one prompt | Kling 4.5 |
+| Cheap low-resolution drafts before a final render | Kling 4.5 (Draft Mode) or HappyWan at 480p |
+
+## Tips for better results
+
+- **Keep one idea per clip.** Forty-five seconds is long for a model but short for a story. One location, one conflict.
+- **Lock the look early.** Settle style, lighting and characters on short tests before spending credits on long takes.
+- **Use references deliberately.** A few clear images of each character from different angles help more than dozens of similar shots.
+- **Describe the ending.** Models handle a clip better when they know where it finishes.
+- **Iterate by editing.** If one detail is wrong, use a text edit instead of regenerating the whole clip.
+
+## Getting started
+
+Open the generator in your browser, pick HappyWan or HappyWan Prime, choose Text, Image or Reference to Video, and write your first prompt beat by beat. Run a 5-second 480p test, adjust, then render the full clip. New accounts can start free, and every cost is displayed before you press generate.
