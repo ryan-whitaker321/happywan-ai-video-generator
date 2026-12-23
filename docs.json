@@ -1,0 +1,8 @@
+{
+  "$schema": "https://docs.page/schema.json",
+  "name": "HappyWan AI Video Guide",
+  "description": "How to make 45-second AI videos with sound using HappyWan and Kling 4.5",
+  "content": {
+    "showPageTitle": true
+  }
+}
